@@ -1,0 +1,17 @@
+# Core
+torch==2.1.0
+torchvision
+
+# Mamba state-space model (requires a CUDA toolchain)
+# Install separately per https://github.com/state-spaces/mamba
+mamba-ssm
+
+# Numerical / imaging
+numpy
+scipy
+scikit-image
+opencv-python
+einops
+imageio
+Pillow
+tqdm

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Checkpoints / logs / data (keep directories but ignore contents)
+parameters/*.pth
+*.pth
+flist/*.flist
+*.log
+*.out
+*.aux
+*.bbl
+*.blg
+*.synctex.gz
